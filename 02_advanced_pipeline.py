@@ -12,7 +12,7 @@ def process_data(item_id, should_fail=False):
         raise ValueError(f"Database timeout on item {item_id}")
         
     logger.info(f"Successfully processed item {item_id}")
-    return item_id
+    return item_id * multiplier
 
 
 @flow(name="Subflow: Strict Pipeline")
